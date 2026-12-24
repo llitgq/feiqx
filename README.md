@@ -8,7 +8,7 @@
 
 无服务器 · 纯局域网 · 开箱即连 · 兼容飞秋协议
 
-[下载安装包](https://gitee.com/LLITGQ/feiqx/releases/latest)
+[下载安装包](https://github.com/llitgq/feiqx/releases/latest) · [Gitee 镜像](https://gitee.com/LLITGQ/feiqx/releases/latest)
 
 </div>
 
